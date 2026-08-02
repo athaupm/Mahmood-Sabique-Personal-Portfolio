@@ -1,0 +1,11 @@
+<svg width="200" height="40" viewBox="0 0 200 40" xmlns="http://www.w3.org/2000/svg">
+  <!-- Horizontal Pen Body -->
+  <path d="M180,10 L30,12 L20,18 L30,24 L180,26 L190,24 L195,18 L190,12 Z" fill="black"/>
+  <!-- Pen Cap/Clip area -->
+  <rect x="140" y="8" width="40" height="20" rx="2" fill="black"/>
+  <!-- Nib -->
+  <path d="M20,18 L0,18 L5,15 Z" fill="black"/>
+  <!-- Details -->
+  <rect x="135" y="8" width="5" height="20" fill="white"/>
+  <rect x="175" y="10" width="2" height="16" fill="white"/>
+</svg>
