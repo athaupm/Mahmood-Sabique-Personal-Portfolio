@@ -164,6 +164,8 @@ ul {
     width: auto;
     object-fit: contain;
     transform: scaleX(-1);
+    align-self: flex-start;
+    margin-inline-start: 10px;
 }
 
 .nav-links {
