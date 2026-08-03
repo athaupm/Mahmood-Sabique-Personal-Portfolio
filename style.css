@@ -158,8 +158,8 @@ ul {
 }
 
 .logo-icon-img {
-    height: 25px;
-    /* Reduced from 35px */
+    height: 20px;
+    /* Reduced from 25px */
     width: auto;
     object-fit: contain;
     transform: scaleX(-1) translateY(2px);
