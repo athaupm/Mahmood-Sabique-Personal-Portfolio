@@ -153,12 +153,12 @@ document.addEventListener('DOMContentLoaded', () => {
 
     const timelineTrans = [
         {
-            h3: ["Master of Arts in Quranic Exegesis & Hadith Science", "ماجستير في التفسير وعلوم الحديث"],
+            h3: ["Master's in Quranic Exegesis & Hadith", "ماجستير في التفسير وعلوم الحديث"],
             date: ["Present", "الحالي"],
             p: ["Al Qasimia University, Sharjah", "الجامعة القاسمية، الشارقة"]
         },
         {
-            h3: ["Bachelor of Arts in Exegesis & Holy Quran Sciences", "بكالوريوس في التفسير وعلوم القرآن الكريم"],
+            h3: ["Bachelor's Degree in Exegesis & Holy Quran Sciences", "بكالوريوس في التفسير وعلوم القرآن الكريم"],
             date: ["December 2025", "ديسمبر 2025"],
             p: ["Al Qasimia University, Sharjah", "الجامعة القاسمية، الشارقة"]
         },
@@ -327,11 +327,12 @@ document.addEventListener('DOMContentLoaded', () => {
             statusMsg.style.display = 'none';
 
             const formData = new FormData(contactForm);
+            const urlEncodedData = new URLSearchParams(formData);
 
             // Fetch submission to Google Forms
             fetch(contactForm.action, {
                 method: 'POST',
-                body: formData,
+                body: urlEncodedData,
                 mode: 'no-cors'
             })
             .then(() => {
