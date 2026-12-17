@@ -140,9 +140,8 @@ ul {
 
 .logo {
     display: flex;
-    flex-direction: column;
     align-items: center;
-    gap: 2px;
+    gap: 10px;
     text-decoration: none;
 }
 
@@ -163,9 +162,9 @@ ul {
     /* Reduced from 25px */
     width: auto;
     object-fit: contain;
-    transform: scaleX(-1);
-    align-self: flex-start;
-    margin-inline-start: 10px;
+    transform: scaleX(-1) translateY(2px);
+    /* Flip horizontally and nudge down slightly for visual center */
+    /* Flip horizontally */
 }
 
 .nav-links {
@@ -1002,7 +1001,9 @@ body:not(.rtl-mode) .lang-switch-btn {
     font-family: 'Reem Kufi', sans-serif;
 }
 
-
+.rtl-mode .logo-icon-img {
+    transform: scaleX(1) translateY(2px);
+}
 
 /* Font 2: Amiri for Section Titles, Card/Timeline/Cert Headings & Dates */
 .rtl-mode h2.section-title,
